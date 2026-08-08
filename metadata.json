@@ -1,0 +1,6 @@
+{
+  "name": "RX SAFARI PHARMACY",
+  "description": "Online Pharmacy & Health Store - Your Health, Delivered with Care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
